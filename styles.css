@@ -1,0 +1,30 @@
+*, *::before,  *::after { 
+    box-sizing: border-box;
+}
+
+:root{
+    --cm-primary: #0f766e;
+    --cm-bg: #f8fafc;
+}
+
+body{
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--cm-bg);
+    color: #1f2937;
+}
+.cm-table{
+    width: 100%;
+    border-collapse: collapse;
+
+}
+
+.cm-table th, .cm-table td {
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.cm-table thead th {
+    background: var(--cm-primary);
+    color: white;
+}
